@@ -1,0 +1,379 @@
+/* Meetings & Events Page */
+
+.events-intro {
+  padding: var(--space-16) 0 var(--space-8);
+}
+
+.events-intro__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-16);
+  align-items: start;
+}
+
+.events-intro__heading {
+  font-size: clamp(var(--fs-2xl), 3vw, var(--fs-4xl));
+  font-weight: 300;
+  color: var(--color-green-dark);
+  margin-top: var(--space-4);
+}
+
+.events-intro__body {
+  font-size: var(--fs-base);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.8;
+  margin-top: var(--space-4);
+}
+
+.events-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  align-self: center;
+}
+
+.event-stat {
+  background: var(--color-green-pale);
+  padding: var(--space-8) var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  border-top: 2px solid var(--color-green-muted);
+  transition: all var(--transition-base);
+}
+
+.event-stat:hover {
+  background: var(--color-green-dark);
+}
+
+.event-stat:hover .event-stat__number,
+.event-stat:hover .event-stat__label {
+  color: var(--color-white);
+}
+
+.event-stat__number {
+  font-family: var(--font-serif);
+  font-size: var(--fs-5xl);
+  font-weight: 300;
+  color: var(--color-green-dark);
+  line-height: 1;
+  transition: color var(--transition-base);
+}
+
+.event-stat__label {
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  transition: color var(--transition-base);
+}
+
+/* Spaces */
+.spaces-section {
+  padding: var(--space-8) 0 var(--space-24);
+}
+
+.spaces-heading {
+  font-size: clamp(var(--fs-2xl), 3vw, var(--fs-4xl));
+  font-weight: 300;
+  color: var(--color-green-dark);
+  margin: var(--space-4) 0 var(--space-10);
+}
+
+.spaces-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+}
+
+.space-card {
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-base);
+}
+
+.space-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.space-card__image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.space-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-xslow);
+}
+
+.space-card:hover .space-card__image img {
+  transform: scale(1.07);
+}
+
+.space-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.25) 0%, transparent 60%);
+}
+
+.space-card__size {
+  position: absolute;
+  bottom: var(--space-4);
+  right: var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--fs-xs);
+  color: var(--color-white);
+  font-weight: 400;
+}
+
+.space-card__body {
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.space-card__name {
+  font-family: var(--font-serif);
+  font-size: var(--fs-xl);
+  font-weight: 400;
+  color: var(--color-green-dark);
+}
+
+.space-card__desc {
+  font-size: var(--fs-sm);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.7;
+}
+
+.capacity-table {
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.capacity-table__label {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+  display: block;
+}
+
+.capacity-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.capacity-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.capacity-item__count {
+  font-family: var(--font-serif);
+  font-size: var(--fs-xl);
+  font-weight: 400;
+  color: var(--color-green-dark);
+  line-height: 1;
+}
+
+.capacity-item__layout {
+  font-size: 0.6rem;
+  text-transform: capitalize;
+  color: var(--color-text-muted);
+  letter-spacing: 0.06em;
+}
+
+.space-features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.space-features li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--fs-sm);
+  color: var(--color-text-mid);
+}
+
+/* Weddings */
+.weddings-section {
+  padding: var(--space-24) 0;
+  background: var(--color-off-white);
+}
+
+.weddings-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  align-items: center;
+  min-height: 560px;
+}
+
+.weddings-image {
+  height: 580px;
+  overflow: hidden;
+}
+
+.weddings-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-xslow);
+}
+
+.weddings-image:hover img {
+  transform: scale(1.05);
+}
+
+.weddings-text {
+  padding: var(--space-16) var(--space-16) var(--space-16) var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.weddings-heading {
+  font-size: clamp(var(--fs-2xl), 3vw, var(--fs-4xl));
+  font-weight: 300;
+  color: var(--color-green-dark);
+  margin-top: var(--space-4);
+}
+
+.weddings-body {
+  font-size: var(--fs-base);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.8;
+}
+
+.weddings-features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.weddings-features li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--fs-sm);
+  color: var(--color-text-mid);
+}
+
+/* Packages */
+.packages-section {
+  padding: var(--space-24) 0;
+}
+
+.packages-heading {
+  font-size: clamp(var(--fs-2xl), 3vw, var(--fs-4xl));
+  font-weight: 300;
+  color: var(--color-green-dark);
+  margin: var(--space-4) 0 var(--space-10);
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.package-card {
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-base);
+}
+
+.package-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.package-card__image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.package-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-xslow);
+}
+
+.package-card:hover .package-card__image img {
+  transform: scale(1.07);
+}
+
+.package-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.15) 0%, transparent 60%);
+}
+
+.package-card__body {
+  padding: var(--space-6) var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.package-card__name {
+  font-size: var(--fs-lg);
+  font-weight: 400;
+  color: var(--color-green-dark);
+}
+
+.package-card__desc {
+  font-size: var(--fs-sm);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.7;
+}
+
+@media (max-width: 1024px) {
+  .spaces-grid,
+  .packages-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .events-intro__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .spaces-grid,
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .weddings-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .weddings-image {
+    height: 320px;
+  }
+
+  .weddings-text {
+    padding: var(--space-10) 0 0;
+  }
+}

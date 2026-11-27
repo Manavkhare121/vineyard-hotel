@@ -1,0 +1,473 @@
+/* ============================================================
+   VINEYARD HOTEL — GLOBAL CSS VARIABLES & BASE STYLES
+   Matches the Vineyard Hotel color palette and typography
+   ============================================================ */
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('../../public/fonts/cormorant-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('../../public/fonts/cormorant-italic.woff2') format('woff2');
+}
+
+/* ---- CSS CUSTOM PROPERTIES ---- */
+@font-face{font-family:Mori;src:url('../../public/fonts/mori-regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Mori;src:url('../../public/fonts/mori-medium.woff2') format('woff2');font-weight:500 700;font-display:swap}
+:root {
+  /* Colors */
+  --color-green-dark: #943e17;
+  --color-green-mid: #a8481c;
+  --color-green-light: #b45020;
+  --color-green-muted: #984219;
+  --color-green-pale: #fff4ec;
+  --color-green-accent: #cb642d;
+
+  --color-white: #ffffff;
+  --color-off-white: #ffffff;
+  --color-cream: #fff7f1;
+  --color-warm-grey: #f6e6da;
+
+  --color-text-dark: #232323;
+  --color-text-mid: #3d3d3d;
+  --color-text-light: #6b6b6b;
+  --color-text-muted: #9b9b9b;
+
+  --color-gold: #b65526;
+  --color-gold-light: #c87547;
+  --color-border: #e0dbd4;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Mori', 'Helvetica Neue', sans-serif;
+
+  /* Font sizes */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 2.5rem;
+  --fs-4xl: 3rem;
+  --fs-5xl: 3.75rem;
+  --fs-6xl: 5rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Layout */
+  --container-max: 1440px;
+  --container-pad: 2rem;
+  --header-h: 90px;
+
+  /* Transitions */
+  --transition-fast: 200ms ease;
+  --transition-base: 350ms ease;
+  --transition-slow: 600ms ease;
+  --transition-xslow: 900ms ease;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.16);
+  --shadow-xl: 0 16px 48px rgba(0,0,0,0.20);
+}
+
+/* ---- RESET & BASE ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  color: var(--color-text-dark);
+  background-color: var(--color-white);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+/* ---- TYPOGRAPHY UTILITIES ---- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-green-muted);
+}
+
+.eyebrow--light {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ---- LAYOUT UTILITIES ---- */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-pad);
+}
+
+.section-pad {
+  padding: var(--space-24) 0;
+}
+
+.section-pad--lg {
+  padding: var(--space-32) 0;
+}
+
+/* ---- BUTTON STYLES ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.9rem 2rem;
+  border: 1px solid transparent;
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--transition-base);
+}
+
+.btn:hover::before {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.btn-primary {
+  background: var(--color-green-dark);
+  color: var(--color-white);
+  border-color: var(--color-green-dark);
+}
+
+.btn-primary::before {
+  background: var(--color-green-light);
+}
+
+.btn-primary:hover {
+  color: var(--color-white);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-green-dark);
+  border-color: var(--color-green-dark);
+}
+
+.btn-outline::before {
+  background: var(--color-green-dark);
+}
+
+.btn-outline:hover {
+  color: var(--color-white);
+}
+
+.btn-outline-white {
+  background: transparent;
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+
+.btn-outline-white::before {
+  background: var(--color-white);
+}
+
+.btn-outline-white:hover {
+  color: var(--color-green-dark);
+}
+
+.btn-gold {
+  background: var(--color-gold);
+  color: var(--color-white);
+  border-color: var(--color-gold);
+}
+
+.btn-gold::before {
+  background: var(--color-gold-light);
+}
+
+.btn span {
+  position: relative;
+  z-index: 1;
+}
+
+/* Arrow icon in buttons */
+.btn-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-green-dark);
+  transition: gap var(--transition-base);
+}
+
+.btn-arrow:hover {
+  gap: var(--space-4);
+}
+
+.btn-arrow svg {
+  transition: transform var(--transition-base);
+}
+
+.btn-arrow:hover svg {
+  transform: translateX(4px);
+}
+
+.btn-arrow--white {
+  color: var(--color-white);
+}
+
+/* ---- IMAGE EFFECTS ---- */
+.img-hover-zoom {
+  overflow: hidden;
+}
+
+.img-hover-zoom img {
+  transition: transform var(--transition-xslow) ease;
+}
+
+.img-hover-zoom:hover img {
+  transform: scale(1.06);
+}
+
+/* ---- DIVIDER ---- */
+.divider {
+  width: 40px;
+  height: 1px;
+  background: var(--color-green-muted);
+  margin: var(--space-6) 0;
+}
+
+.divider--center {
+  margin: var(--space-6) auto;
+}
+
+.divider--gold {
+  background: var(--color-gold);
+}
+
+/* ---- OVERLAY ---- */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.5) 100%);
+}
+
+.overlay--dark {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.overlay--green {
+  background: linear-gradient(135deg, rgba(91,38,16, 0.85) 0%, rgba(142,62,26, 0.6) 100%);
+}
+
+/* ---- SCROLL ANIMATIONS ---- */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.fade-in.in-view {
+  opacity: 1;
+}
+
+/* ---- CUSTOM SCROLLBAR ---- */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-warm-grey);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-green-muted);
+  border-radius: 3px;
+}
+
+/* ---- PAGE TRANSITIONS ---- */
+.page-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.page-exit {
+  opacity: 1;
+}
+
+.page-exit-active {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* ---- UTILITY CLASSES ---- */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.text-white { color: var(--color-white); }
+.text-green { color: var(--color-green-dark); }
+.text-gold { color: var(--color-gold); }
+.text-muted { color: var(--color-text-muted); }
+.bg-off-white { background-color: var(--color-off-white); }
+.bg-cream { background-color: var(--color-cream); }
+.bg-green-dark { background-color: var(--color-green-dark); }
+.bg-green-pale { background-color: var(--color-green-pale); }
+.relative { position: relative; }
+.overflow-hidden { overflow: hidden; }
+
+/* ---- RATING STARS ---- */
+.stars {
+  display: flex;
+  gap: 2px;
+  color: var(--color-gold);
+}
+
+/* ---- BADGE ---- */
+.badge {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.8rem;
+  background: var(--color-green-dark);
+  color: var(--color-white);
+  border-radius: 2px;
+}
+
+/* ---- RESPONSIVE GRID ---- */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-8); }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-8); }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-6); }
+
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --container-pad: 1.25rem;
+    --space-24: 4rem;
+    --space-32: 5rem;
+    --header-h: 70px;
+  }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .btn { padding: 0.8rem 1.5rem; }
+}
+
+main.missing-page-part{text-align:center;padding:12rem 2rem 7rem}.missing-page-part p{margin:2rem auto}
+
+:root{--terracotta:#aa5028;--apricot:#df9867;--card-pad:clamp(1.25rem,2.3vw,2.2rem);--card-gap:1rem;--color-gold:var(--terracotta);--color-gold-light:var(--apricot)}
+.stay-summary{max-width:54rem;margin:3rem auto;padding:var(--card-pad);background:white}.stay-summary p{margin:.8rem 0}
+.roll-window{display:inline-grid;overflow:hidden;line-height:1.25;vertical-align:middle}.roll-track{display:grid;height:1.25em;transition:transform .38s cubic-bezier(.22,1,.36,1)}.roll-track>span{display:block;white-space:nowrap;height:1.25em}.roll-track>span+span{color:white}
+:is(button,a):has(.roll-window){position:relative;isolation:isolate;overflow:hidden}.estate :is(button,a):has(.roll-window),.btn-arrow:has(.roll-window),.footer__newsletter:has(.roll-window){padding:.7em 1em}
+:is(button,a):has(.roll-window)::before{content:"";position:absolute;inset:0;background:var(--terracotta);z-index:-1;transform:scaleY(0);transform-origin:bottom;transition:transform .43s cubic-bezier(.22,1,.36,1)}
+:is(button,a):has(.roll-window):is(:hover,:focus-visible)::before{transform:scaleY(1)}:is(button,a):is(:hover,:focus-visible) .roll-track{transform:translateY(-100%)}
+.booking-bar .booking-bar__submit,.btn-gold{background:var(--terracotta);color:white}.booking-bar .booking-bar__submit::before,.btn-gold:has(.roll-window)::before{background:#773616}
+main :is(.room-card__body,.special-offer-card__body,.space-card__body,.package-card__body,.pool-card__body,.venue-card__body,.estate-cards a>div){display:flex;flex-direction:column;align-items:flex-start;gap:var(--card-gap);padding:var(--card-pad);min-width:0}main :is(.room-card__body,.special-offer-card__body,.space-card__body,.package-card__body,.pool-card__body,.venue-card__body,.estate-cards a>div)>*{margin-block:0}main :is(.room-card__body,.special-offer-card__body,.space-card__body,.package-card__body,.pool-card__body,.venue-card__body)>:last-child{margin-top:auto}
+@media(prefers-reduced-motion:reduce){.roll-track,:is(button,a):has(.roll-window)::before{transition:none}}
+
+.roll-window{perspective:450px}.roll-track{transform-style:preserve-3d}.roll-track>span{backface-visibility:hidden;transform-origin:center bottom;transition:transform .38s cubic-bezier(.22,1,.36,1)}.roll-track>span+span{transform-origin:center top;transform:rotateX(-85deg);color:#fff7ed}:is(button,a):is(:hover,:focus-visible) .roll-track>span:first-child{transform:rotateX(85deg)}:is(button,a):is(:hover,:focus-visible) .roll-track>span+span{transform:rotateX(0)}@media(prefers-reduced-motion:reduce){.roll-track>span{transition:none}}
+
+.route-loading { min-height: 100svh; background: white; }

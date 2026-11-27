@@ -1,0 +1,78 @@
+export const meetingsPage = {
+  hero: {
+    heading: "Meetings & Events",
+    subheading: "Inspiring spaces for extraordinary occasions",
+    imageKey: "events_hero",
+  },
+  intro: {
+    heading: "The Vineyard Conference Centre",
+    body: "Our dedicated conference centre spans two light-filled floors and features 13 flexible event rooms, modern audiovisual technology, and stunning garden surroundings. Whether you're hosting an intimate boardroom meeting or a 180-guest gala dinner, we have the perfect space.",
+  },
+  spaces: [
+    {
+      id: "camphor",
+      name: "Camphor Suite",
+      capacity: { banquet: 180, classroom: 120, cinema: 150, boardroom: 40 },
+      size: "320 m²",
+      description: "Our largest event space, the Camphor Suite, features natural daylight from floor-to-ceiling windows overlooking our gardens. Soundproof sliding panels allow the space to be subdivided.",
+      features: ["Natural daylight", "Garden views", "Soundproof sliding panels", "Full AV equipment", "Dedicated breakout areas"],
+      imageKey: "venue_camphor",
+    },
+    {
+      id: "terraces",
+      name: "The Terraces",
+      capacity: { banquet: 120, classroom: 80, cinema: 100, boardroom: 30 },
+      size: "240 m²",
+      description: "The Terraces offers a beautiful indoor-outdoor flow with direct access to our garden terraces, ideal for conferences that transition to alfresco cocktail functions.",
+      features: ["Indoor-outdoor flow", "Garden terrace access", "Natural daylight", "Full AV equipment", "Flexible layout"],
+      imageKey: "venue_terraces",
+    },
+    {
+      id: "boardroom",
+      name: "Executive Boardrooms",
+      capacity: { boardroom: 12 },
+      size: "45 m²",
+      description: "Four intimate executive boardrooms designed for focused business meetings and presentations, each equipped with high-speed Wi-Fi and modern AV facilities.",
+      features: ["Seats up to 12", "High-speed Wi-Fi", "Smart AV system", "Garden views", "Dedicated support staff"],
+      imageKey: "venue_boardroom",
+    },
+  ],
+  weddings: {
+    eyebrow: "Weddings",
+    heading: "Your Perfect Day",
+    body: "With the majestic backdrop of Table Mountain and 8 acres of lush gardens, The Vineyard Hotel provides an unrivalled setting for your wedding day. Our dedicated events team will work with you to create the wedding of your dreams.",
+    features: [
+      "Dedicated wedding coordinator",
+      "Indoor and outdoor ceremony options",
+      "Tailored catering menus",
+      "Accommodation packages for wedding guests",
+      "Bridal suite",
+      "Photography opportunities throughout the gardens",
+    ],
+    imageKey: "wedding_feature",
+    cta: { label: "Enquire About Weddings", path: "/contact" },
+  },
+  packages: [
+    {
+      id: 1,
+      name: "Day Conference Package",
+      description: "Full day conference room hire with tea/coffee on arrival, mid-morning break, lunch buffet, afternoon tea break, and all standard AV equipment.",
+      imageKey: "package_day",
+      cta: { label: "Get a Quote", path: "/contact" },
+    },
+    {
+      id: 2,
+      name: "Residential Conference Package",
+      description: "Two-day residential conference with accommodation, all meals, two coffee breaks per day, and a team-building activity in the gardens.",
+      imageKey: "package_residential",
+      cta: { label: "Get a Quote", path: "/contact" },
+    },
+    {
+      id: 3,
+      name: "Gala Dinner Package",
+      description: "An unforgettable evening event with cocktails in the garden, three-course dinner, wines, dancing, and full decorative theming.",
+      imageKey: "package_gala",
+      cta: { label: "Get a Quote", path: "/contact" },
+    },
+  ],
+};

@@ -1,0 +1,131 @@
+import { offers } from './offersData';
+
+export const homePage = {
+  hero: {
+    slides: [
+      {
+        id: 1,
+        heading: "A Garden Sanctuary in the Heart of Cape Town",
+        subheading: "Nestled against the eastern slopes of Table Mountain, surrounded by 8 acres of lush gardens",
+        cta: { label: "Explore the Hotel", path: "/about" },
+        imageKey: "hero1",
+      },
+      {
+        id: 2,
+        heading: "Luxury Rooms & Suites",
+        subheading: "Contemporary comfort in a historic setting, with views of the mountains and gardens",
+        cta: { label: "View Rooms", path: "/stay/rooms" },
+        imageKey: "hero2",
+      },
+      {
+        id: 3,
+        heading: "Exceptional Dining Experiences",
+        subheading: "From wood-fired Italian cuisine to alfresco garden dining, every meal is an occasion",
+        cta: { label: "Discover Dining", path: "/eat-and-drink" },
+        imageKey: "hero3",
+      },
+    ],
+  },
+  intro: {
+    eyebrow: "Welcome to The Vineyard Hotel",
+    heading: "Reawaken your sense of wonder",
+    body: "The Vineyard Hotel is an iconic, independently owned property set against the eastern slopes of Table Mountain in Newlands, Cape Town. Surrounded by 8 acres of lush, landscaped gardens along the Liesbeek River, the hotel seamlessly blends historic charm with contemporary luxury.",
+    cta: { label: "Our Story", path: "/about/our-story" },
+  },
+  highlights: [
+    {
+      id: "stay",
+      eyebrow: "Accommodation",
+      heading: "Rooms, Suites & Apartments",
+      body: "Choose from luxurious rooms overlooking Japanese-inspired courtyards, suites with mountain views, or self-catering garden apartments nestled along the Liesbeek River.",
+      cta: { label: "Explore Rooms", path: "/stay" },
+      imageKey: "highlight_stay",
+      imagePosition: "right",
+    },
+    {
+      id: "dining",
+      eyebrow: "Eat & Drink",
+      heading: "World-Class Dining",
+      body: "Explore Eastern Mediterranean cooking at Morii, seasonal menus at The Square, and afternoon tea on the Garden Lounge patio.",
+      cta: { label: "Explore Dining", path: "/eat-and-drink" },
+      imageKey: "highlight_dining",
+      imagePosition: "left",
+    },
+    {
+      id: "spa",
+      eyebrow: "Relax & Play",
+      heading: "Angsana Spa & Wellness",
+      body: "Surrender to the healing traditions of Asia at Angsana Spa. Ten treatment rooms, a signature Rainmist room, indoor heated pool, outdoor pool, and a fully equipped gym.",
+      cta: { label: "Discover the Spa", path: "/relax-and-play/angsana-spa" },
+      imageKey: "highlight_spa",
+      imagePosition: "right",
+    },
+    {
+      id: "events",
+      eyebrow: "Meetings & Events",
+      heading: "Inspiring Event Spaces",
+      body: "Host your next conference, wedding, or celebration in our versatile conference centre with 13 event rooms, natural daylight, and breathtaking garden views.",
+      cta: { label: "Plan Your Event", path: "/meetings-and-events" },
+      imageKey: "highlight_events",
+      imagePosition: "left",
+    },
+  ],
+  gardens: {
+    eyebrow: "Gardens & Art",
+    heading: "8 Acres of Living Beauty",
+    body: "Wander through indigenous gardens, discover South African art installations, and find quiet corners along the Liesbeek River. Our gardens are open for all guests to explore.",
+    cta: { label: "Explore the Gardens", path: "/gardens-and-art" },
+    imageKey: "gardens_feature",
+  },
+  offers,
+  testimonials: {
+    heading: "Guest Experiences",
+    items: [
+      {
+        id: 1,
+        quote: "An absolutely magical stay. The gardens are breathtaking, the staff impeccable, and the food outstanding. We will definitely return.",
+        author: "Sarah M.",
+        location: "London, UK",
+        rating: 5,
+      },
+      {
+        id: 2,
+        quote: "The perfect urban retreat. Waking up to Table Mountain views and birdsong in the garden made this trip truly unforgettable.",
+        author: "James & Claire T.",
+        location: "Sydney, Australia",
+        rating: 5,
+      },
+      {
+        id: 3,
+        quote: "The Angsana Spa was world class. Combined with the stunning setting and exceptional dining, this is Cape Town's finest hotel.",
+        author: "Pierre D.",
+        location: "Paris, France",
+        rating: 5,
+      },
+      {
+        id: 4,
+        quote: "We hosted our wedding here and every detail was perfect. The garden venue with Table Mountain as a backdrop is simply stunning.",
+        author: "Lena & Mark R.",
+        location: "Cape Town, SA",
+        rating: 5,
+      },
+    ],
+  },
+  sustainability: {
+    eyebrow: "Our Commitment",
+    heading: "Responsible Luxury",
+    body: "As a Fair Trade Tourism certified property, we are committed to environmental stewardship, community upliftment, and sustainable practices across every aspect of our operation.",
+    cta: { label: "Learn More", path: "/about/sustainability" },
+    badges: [
+      "Fair Trade Tourism Certified",
+      "Green Leaf Initiative",
+      "SASSI Compliant Seafood",
+      "Carbon Neutral Conferences",
+    ],
+  },
+  instagramSection: {
+    heading: "Follow Our Story",
+    handle: "@vineyardhotel",
+    cta: { label: "Follow on Instagram", path: "https://www.instagram.com/vineyardhotel" },
+  },
+};

@@ -1,0 +1,293 @@
+/* Relax & Play Page */
+
+/* Spa Section */
+.spa-section {
+  padding: var(--space-24) 0;
+  overflow: hidden;
+}
+
+.spa-section__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  align-items: center;
+  min-height: 560px;
+}
+
+.spa-section__text {
+  padding-right: var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.spa-section__heading {
+  font-size: clamp(var(--fs-2xl), 3vw, var(--fs-4xl));
+  font-weight: 300;
+  color: var(--color-green-dark);
+  margin-top: var(--space-4);
+}
+
+.spa-section__body {
+  font-size: var(--fs-base);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.8;
+}
+
+.spa-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  margin: var(--space-2) 0;
+}
+
+.spa-feature {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--fs-sm);
+  color: var(--color-text-mid);
+  padding: var(--space-3);
+  background: var(--color-green-pale);
+}
+
+.spa-feature__icon {
+  color: var(--color-green-muted);
+  font-size: 0.6rem;
+}
+
+.spa-section__image {
+  height: 580px;
+  overflow: hidden;
+}
+
+.spa-section__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Treatments */
+.treatments-section {
+  padding: var(--space-16) 0 var(--space-24);
+  background: var(--color-off-white);
+}
+
+.treatments-heading {
+  font-size: clamp(var(--fs-2xl), 3vw, var(--fs-4xl));
+  font-weight: 300;
+  color: var(--color-green-dark);
+  margin: var(--space-4) 0 var(--space-10);
+}
+
+.treatments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.treatment-card {
+  background: var(--color-white);
+  padding: var(--space-8);
+  border-top: 2px solid var(--color-green-muted);
+  transition: all var(--transition-base);
+}
+
+.treatment-card:hover {
+  box-shadow: var(--shadow-md);
+  border-top-color: var(--color-green-dark);
+}
+
+.treatment-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.treatment-card__name {
+  font-size: var(--fs-base);
+  font-weight: 500;
+  color: var(--color-green-dark);
+  line-height: 1.4;
+}
+
+.treatment-card__duration {
+  font-size: var(--fs-xs);
+  font-weight: 300;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.treatment-card__desc {
+  font-size: var(--fs-sm);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.7;
+}
+
+/* Pools */
+.pools-section {
+  padding: var(--space-24) 0;
+}
+
+.pools-heading {
+  font-size: clamp(var(--fs-2xl), 3vw, var(--fs-4xl));
+  font-weight: 300;
+  color: var(--color-green-dark);
+  margin: var(--space-4) 0;
+}
+
+.pools-desc {
+  font-size: var(--fs-base);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.8;
+  max-width: 700px;
+  margin-bottom: var(--space-10);
+}
+
+.pools-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+}
+
+.pool-card {
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-base);
+}
+
+.pool-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.pool-card__image {
+  height: 300px;
+  overflow: hidden;
+}
+
+.pool-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-xslow);
+}
+
+.pool-card:hover .pool-card__image img {
+  transform: scale(1.07);
+}
+
+.pool-card__body {
+  padding: var(--space-6) var(--space-8);
+}
+
+.pool-card__name {
+  font-size: var(--fs-xl);
+  font-weight: 400;
+  color: var(--color-green-dark);
+  margin-bottom: var(--space-3);
+}
+
+.pool-card__desc {
+  font-size: var(--fs-sm);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.7;
+}
+
+/* Fitness */
+.fitness-section {
+  padding: var(--space-24) 0;
+  background: var(--color-green-pale);
+}
+
+.fitness-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+
+.fitness-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.fitness-heading {
+  font-size: clamp(var(--fs-2xl), 3vw, var(--fs-4xl));
+  font-weight: 300;
+  color: var(--color-green-dark);
+  margin-top: var(--space-4);
+}
+
+.fitness-desc {
+  font-size: var(--fs-base);
+  font-weight: 300;
+  color: var(--color-text-mid);
+  line-height: 1.8;
+}
+
+.fitness-features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.fitness-features li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--fs-sm);
+  color: var(--color-text-mid);
+}
+
+.fitness-image {
+  height: 480px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.fitness-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-xslow);
+}
+
+.fitness-image:hover img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 900px) {
+  .spa-section__inner,
+  .fitness-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .spa-section__text {
+    padding-right: 0;
+  }
+
+  .spa-section__image,
+  .fitness-image {
+    height: 360px;
+  }
+
+  .treatments-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pools-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .spa-features {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,53 @@
+const uploads = 'https://www.vineyard.co.za/wp-content/uploads/';
+
+export const images = {
+  hero1: '/estate-poster.jpg',
+  hero2: uploads + '2025/07/Sleep-Hero-3.jpg',
+  highlight_stay: uploads + '2025/07/Sleep-Hero-3.jpg',
+  stay_hero: uploads + '2025/07/Sleep-Hero-3.jpg',
+  room_superior: uploads + '2025/07/Sleep-Hero-3.jpg',
+  hero3: uploads + '2026/07/Morii-Carousel.jpg',
+  highlight_dining: uploads + '2026/07/Morii-Carousel.jpg',
+  dining_hero: uploads + '2026/07/Morii-Carousel.jpg',
+  venue_morii: uploads + '2026/07/Morii-Carousel.jpg',
+  highlight_spa: uploads + '2025/07/Pool-Play-1.jpg',
+  spa_hero: uploads + '2025/07/Pool-Play-1.jpg',
+  spa_angsana: uploads + '2025/07/Pool-Play-1.jpg',
+  pool_outdoor: uploads + '2025/07/Pool-Play-1.jpg',
+  pool_indoor: uploads + '2025/07/Pool-Play-1.jpg',
+  fitness_centre: uploads + '2025/07/Pool-Play-1.jpg',
+  highlight_events: uploads + '2025/07/Meet-1-1.jpg',
+  events_hero: uploads + '2025/07/Meet-1-1.jpg',
+  venue_camphor: uploads + '2025/07/Meet-1-1.jpg',
+  venue_terraces: uploads + '2025/07/Meet-1-1.jpg',
+  venue_boardroom: uploads + '2025/07/Meet-1-1.jpg',
+  package_day: uploads + '2025/07/Meet-1-1.jpg',
+  package_residential: uploads + '2025/07/Meet-1-1.jpg',
+  package_gala: uploads + '2025/07/Meet-1-1.jpg',
+  wedding_feature: uploads + '2025/07/Meet-1-1.jpg',
+  offer1: uploads + '2026/09/Book-Direct.jpg',
+  room_suite: uploads + '2026/09/Book-Direct.jpg',
+  offer2: uploads + '2026/09/Complimentary-Wine.jpg',
+  venue_square: uploads + '2026/09/Complimentary-Wine.jpg',
+  offer3: uploads + '2026/11/VINEYARDQ3-17-scaled.jpg',
+  offer4: uploads + '2026/11/VINEYARDQ3-17-scaled.jpg',
+  venue_afternoon_tea: uploads + '2026/11/VINEYARDQ3-17-scaled.jpg',
+  room_classic: uploads + '2025/06/main-hotel.webp',
+  room_garden: uploads + '2025/06/garden-rooms.webp',
+  room_apartment: uploads + '2025/06/garden-rooms.webp',
+  venue_garden_lounge: uploads + '2025/07/Summerhouse-hero-2000.jpg',
+  venue_long_cafe: uploads + '2025/07/Summerhouse-hero-2000.jpg',
+  about_story: uploads + '2025/07/Summerhouse-hero-2000.jpg',
+  gardens_hero: uploads + '2025/07/Aerial-1.jpg',
+  about_hero: uploads + '2025/07/Aerial-1.jpg',
+  contact_hero: uploads + '2025/07/Aerial-1.jpg',
+  gardens_feature: uploads + '2025/06/hero-6.webp',
+  sustainability_feature: uploads + '2025/06/hero-6.webp',
+  gardens_overview: uploads + '2025/06/court-3.webp',
+  art_collection: uploads + '2025/06/court-3.webp',
+};
+
+export const film = 'https://player.vimeo.com/external/1090797078.m3u8?s=a0bc1b783ab82307ef45f5f5914d0dd07a15101e&oauth2_token_id=1787642143';
+export const brand = { crest: '/logo-graphic.svg', wordmark: '/logo-text.svg' };
+
+export const mapEmbed = 'https://maps.google.com/maps?q=The%20Vineyard%20Hotel%2C%20Newlands%2C%20Cape%20Town&output=embed';
