@@ -123,9 +123,28 @@ function AppRoutes() {
   );
 }
 
+function OpeningIntro() {
+  const [visible, setVisible] = React.useState(true);
+
+  if (!visible) return null;
+  return (
+    <div
+      className="opening-intro"
+      aria-hidden="true"
+      onAnimationEnd={event => {
+        if (event.target === event.currentTarget) setVisible(false);
+      }}
+    >
+      <span>The</span>
+      <span>Vineyard</span>
+    </div>
+  );
+}
+
 function App() {
   return (
     <Router>
+      <OpeningIntro />
       <AppRoutes />
     </Router>
   );

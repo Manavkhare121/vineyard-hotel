@@ -464,10 +464,47 @@ main.missing-page-part{text-align:center;padding:12rem 2rem 7rem}.missing-page-p
 :is(button,a):has(.roll-window){position:relative;isolation:isolate;overflow:hidden}.estate :is(button,a):has(.roll-window),.btn-arrow:has(.roll-window),.footer__newsletter:has(.roll-window){padding:.7em 1em}
 :is(button,a):has(.roll-window)::before{content:"";position:absolute;inset:0;background:var(--terracotta);z-index:-1;transform:scaleY(0);transform-origin:bottom;transition:transform .43s cubic-bezier(.22,1,.36,1)}
 :is(button,a):has(.roll-window):is(:hover,:focus-visible)::before{transform:scaleY(1)}:is(button,a):is(:hover,:focus-visible) .roll-track{transform:translateY(-100%)}
-.booking-bar .booking-bar__submit,.btn-gold{background:var(--terracotta);color:white}.booking-bar .booking-bar__submit::before,.btn-gold:has(.roll-window)::before{background:#773616}
+.booking-bar .booking-bar__submit,.btn-gold{--roll-hover-color:var(--terracotta);background:var(--terracotta);color:white}.booking-bar .booking-bar__submit::before,.btn-gold:has(.roll-window)::before{background:white}
 main :is(.room-card__body,.special-offer-card__body,.space-card__body,.package-card__body,.pool-card__body,.venue-card__body,.estate-cards a>div){display:flex;flex-direction:column;align-items:flex-start;gap:var(--card-gap);padding:var(--card-pad);min-width:0}main :is(.room-card__body,.special-offer-card__body,.space-card__body,.package-card__body,.pool-card__body,.venue-card__body,.estate-cards a>div)>*{margin-block:0}main :is(.room-card__body,.special-offer-card__body,.space-card__body,.package-card__body,.pool-card__body,.venue-card__body)>:last-child{margin-top:auto}
 @media(prefers-reduced-motion:reduce){.roll-track,:is(button,a):has(.roll-window)::before{transition:none}}
 
-.roll-window{perspective:450px}.roll-track{transform-style:preserve-3d}.roll-track>span{backface-visibility:hidden;transform-origin:center bottom;transition:transform .38s cubic-bezier(.22,1,.36,1)}.roll-track>span+span{transform-origin:center top;transform:rotateX(-85deg);color:#fff7ed}:is(button,a):is(:hover,:focus-visible) .roll-track>span:first-child{transform:rotateX(85deg)}:is(button,a):is(:hover,:focus-visible) .roll-track>span+span{transform:rotateX(0)}@media(prefers-reduced-motion:reduce){.roll-track>span{transition:none}}
+.roll-window{perspective:450px}.roll-track{transform-style:preserve-3d}.roll-track>span{backface-visibility:hidden;transform-origin:center bottom;transition:transform .38s cubic-bezier(.22,1,.36,1)}.roll-track>span+span{transform-origin:center top;transform:rotateX(-85deg);color:var(--roll-hover-color, white)}:is(button,a):is(:hover,:focus-visible) .roll-track>span:first-child{transform:rotateX(85deg)}:is(button,a):is(:hover,:focus-visible) .roll-track>span+span{transform:rotateX(0)}@media(prefers-reduced-motion:reduce){.roll-track>span{transition:none}}
 
 .route-loading { min-height: 100svh; background: white; }
+
+.opening-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .22em;
+  overflow: hidden;
+  touch-action: none;
+  color: white;
+  background: #000;
+  font: 400 clamp(2.8rem, 10vw, 9rem)/1 var(--font-serif);
+  animation: intro-reveal .5s cubic-bezier(.45, 0, .35, 1) 1.52s both;
+}
+
+.opening-intro span {
+  --entry-x: -1em;
+  animation: intro-word 1.4s ease-in-out both;
+}
+
+.opening-intro span + span { --entry-x: 1em; }
+
+@keyframes intro-word {
+  from { opacity: 0; transform: translateX(var(--entry-x)); }
+  to { transform: translateX(0); }
+}
+
+@keyframes intro-reveal {
+  from { transform: translateY(0); }
+  to { transform: translateY(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-intro { display: none; }
+}

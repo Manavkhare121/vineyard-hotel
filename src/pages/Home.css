@@ -8,13 +8,13 @@
 
 .gallery-section {
   background: white;
-  padding: clamp(1rem, 3vw, 2.5rem) 0;
+  padding: 0;
 }
 .gallery-section .estate-gallery {
   display: flex;
   gap: clamp(.6rem, 1.2vw, 1rem);
   padding-inline: 5vw;
-  overflow: hidden;
+  overflow: clip;
   scrollbar-width: none;
 }
 .estate-gallery::-webkit-scrollbar { display: none; }
@@ -28,3 +28,31 @@
 }
 
 @media(prefers-reduced-motion:reduce){.hero-stage,.hero-pin{height:auto;position:relative}.hero-pin .estate-hero{height:78svh}.hero-intro{position:static;padding:2.5rem 6vw}}
+
+
+@media (max-width: 700px) {
+  .gallery-section .estate-gallery img {
+    width: 90vw;
+    aspect-ratio: 4 / 5;
+  }
+}
+
+@keyframes gallery-drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(var(--gallery-shift)); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gallery-section .estate-gallery img {
+    animation: gallery-drift var(--gallery-duration) linear infinite;
+  }
+}
+
+.spa .estate-link::before {
+  background: white;
+}
+
+.spa .estate-link:is(:hover, :focus-visible) {
+  --roll-hover-color: var(--terracotta);
+  color: var(--terracotta);
+}

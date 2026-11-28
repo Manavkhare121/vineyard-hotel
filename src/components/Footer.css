@@ -211,3 +211,14 @@
 }
 
 .footer__newsletter{display:inline-block;margin:1rem 0;border-bottom:1px solid #c87547;color:inherit;padding-bottom:.25rem}
+
+.footer .footer__newsletter::before,
+.footer__book .btn::before {
+  background: white;
+}
+
+.footer .footer__newsletter:is(:hover, :focus-visible),
+.footer__book .btn:is(:hover, :focus-visible) {
+  --roll-hover-color: var(--terracotta);
+  color: var(--terracotta);
+}
